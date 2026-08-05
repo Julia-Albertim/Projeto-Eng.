@@ -1,9 +1,13 @@
-Projeto Criado Para Usabilidade Do Trabalo Da Api
+Projeto de API
+Projeto criado para o desenvolvimento do trabalho de API.
 
-Trabalharemos com branchs/ mantenham a ética e os bons custumes tanto no código quanto nos Commits / Lembrar de deixar tudo commitado  / Comente a linha de codigo caso for algo mais complexo
-vamos evitar o uso de chatgpt e inteligencias artificiais, vamos gastar dedo!! 
+Orientações para a equipe
 
+Trabalharemos utilizando branches. 
+Mantenham a ética e os bons costumes tanto no código quanto nos commits. 
+Lembrem-se de deixar todas as alterações devidamente commitadas. 
+Comentem o código sempre que houver alguma lógica mais complexa. 
+Vamos evitar o uso do ChatGPT e de outras inteligências artificiais. Vamos colocar a mão na massa e gastar os dedos! 
 
-Lembrem-se : TODOS, TODOS, precisam trabalhar e ajudar no projeto !!! 
-
-s2 (é um coração)
+Participação
+Todos, sem exceção, precisam trabalhar e colaborar com o projeto!
